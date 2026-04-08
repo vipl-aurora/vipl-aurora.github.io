@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Us on Aurora Group</title>
+    <link>//localhost:1313/categories/us/</link>
+    <description>Recent content in Us on Aurora Group</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>user@example.com (Your Name)</managingEditor>
+    <webMaster>user@example.com (Your Name)</webMaster>
+    <copyright>© Visual Information Processing Lab</copyright><atom:link href="//localhost:1313/categories/us/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

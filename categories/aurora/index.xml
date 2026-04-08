@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aurora on Aurora Group</title>
+    <link>//localhost:1313/categories/aurora/</link>
+    <description>Recent content in Aurora on Aurora Group</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>user@example.com (Your Name)</managingEditor>
+    <webMaster>user@example.com (Your Name)</webMaster>
+    <copyright>© Visual Information Processing Lab</copyright>
+    <lastBuildDate>Sun, 02 Apr 2023 00:00:00 +0200</lastBuildDate><atom:link href="//localhost:1313/categories/aurora/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Spiral</title>
+      <link>//localhost:1313/aurora/spiral/</link>
+      <pubDate>Sun, 02 Apr 2023 00:00:00 +0200</pubDate><author>user@example.com (Your Name)</author>
+      <guid>//localhost:1313/aurora/spiral/</guid>
+        <media:content url="//localhost:1313/aurora/spiral/N20031221G215601_hu_dc6b675b99108e1c.jpg" type="image/jpeg"/>
+        <description>
+          &lt;img src=&quot;//localhost:1313/aurora/spiral/N20031221G215601_hu_dc6b675b99108e1c.jpg&quot; /&gt;
+          &lt;p&gt;&lt;no value&gt;&lt;/p&gt;
+        </description></item>
+  </channel>
+</rss>
